@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
-# 검색로봇 수집 정책 (원상복구철거센터 · 대전·세종·충청 원상복구 철거)
+# 이 사이트(cheolgeo-kr.github.io)는 https://cheolgeo-kr.pages.dev/ 로 이전했습니다. (2026-12-17)
+# 검색로봇은 리다이렉트를 확인할 수 있도록 수집을 허용하며, 새 사이트의 안내는
+# https://cheolgeo-kr.pages.dev/robots.txt 를 기준으로 합니다.
 Sitemap: https://cheolgeo-kr.github.io/sitemap.xml
